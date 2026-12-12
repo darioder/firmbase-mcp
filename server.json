@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ch.firmbase/formation",
+  "title": "Firmbase — Swiss Company Formation",
+  "description": "Check Swiss AG & GmbH formations (Zefix, CO/HRegV, prices) and open them in the Firmbase wizard.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.firmbase.ch/en/mcp",
+  "repository": {
+    "url": "https://github.com/darioder/firmbase-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://www.firmbase.ch/icons/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.firmbase.ch/api/mcp"
+    }
+  ]
+}
